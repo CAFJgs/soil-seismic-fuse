@@ -1,0 +1,359 @@
+{
+  "data": {
+    "forcy_packets_published": 456,
+    "forcy_columns": 120,
+    "fordy_events_published": 200,
+    "sentinel_cells": 15076,
+    "sentinel_share": 0.276,
+    "G1_impossible_AAc": 20,
+    "G2_flagged": 214,
+    "G5_removed": 1,
+    "removed_missing_rotation_or_settlement": 10,
+    "removed_on_clay": 24,
+    "fordy_removed_missing": 39,
+    "fordy_removed_on_clay": 29,
+    "tests_on_clay_flagged": {
+      "FoRCy": 24,
+      "FoRDy": 32,
+      "total": 56
+    },
+    "converted_model_to_prototype_scale": 126,
+    "converted_series": [
+      "MAH01",
+      "MAH03",
+      "MAHS-1"
+    ],
+    "settlement_definitions": 3,
+    "settlement_definition_by_series": {
+      "Cyclic loading experiment": "zero moment",
+      "LJD01": "zero shear",
+      "MAH03": "zero shear",
+      "MAHS-1": "zero shear",
+      "P2011SQF": "zero shear",
+      "SSG_02": "local minimum",
+      "SSG_03": "local minimum",
+      "SSG_04": "local minimum",
+      "TRISEE_HD": "zero shear",
+      "TRISEE_LD": "zero shear"
+    },
+    "laboratories": 4,
+    "campaigns_per_laboratory": {
+      "ELSA Ispra": 2,
+      "NTUA Athens": 1,
+      "PWRI Tsukuba": 1,
+      "UC Davis": 6
+    },
+    "fordy_series_also_in_forcy": [
+      "LJD01",
+      "SSG03",
+      "SSG04"
+    ],
+    "fordy_events_series_also_in_forcy": 26,
+    "forcy_packets_used": 402,
+    "forcy_events_used": 108,
+    "forcy_campaigns": 10,
+    "fordy_events_used": 132,
+    "fordy_campaigns": 7,
+    "largest_campaign": "P2011SQF",
+    "largest_campaign_share": 0.396,
+    "sands": [
+      "Longstone Sand",
+      "Nevada Sand",
+      "Ticino Sand",
+      "Toyoura Sand"
+    ],
+    "archives_sha256": {
+      "FoRCy_14307.zip": "4be8f4fbc0a95e7bc19d60fc740eb8e702c4d2bbe517c67304a2c3b0dd8f415a",
+      "FoRDy_529_bag_2023-10-09.tgz": "5c897fd81aa65b0904b65330f30645444c8ad40bcd4358c15353759d8a096824"
+    }
+  },
+  "eda": {
+    "negative_settlement_packets": 25,
+    "spearman_Dr_rate_pooled": -0.47,
+    "spearman_Dr_rate_within": {
+      "Cyclic loading experiment": -0.75,
+      "LJD01": -0.75,
+      "MAHS-1": 0.06,
+      "P2011SQF": 0.18
+    },
+    "P2011SQF_rate_equal_load": {
+      "65": 11.62,
+      "93": 7.61
+    },
+    "P2011SQF_rate_change_65_to_93": -0.35,
+    "g7_series_consistent": [
+      "Cyclic loading experiment",
+      "MAH03",
+      "MAHS-1",
+      "P2011SQF",
+      "SSG_02",
+      "SSG_03",
+      "SSG_04",
+      "TRISEE_HD",
+      "TRISEE_LD"
+    ],
+    "g7_series_inconsistent": [
+      "LJD01"
+    ],
+    "distinct_configurations": 50,
+    "k_elbow": 5,
+    "ari_at_elbow": 0.44,
+    "silhouette_at_elbow": 0.48,
+    "max_ari_kmeans": 0.45,
+    "k_best_silhouette": 12,
+    "k_best_bic": 11,
+    "seed_stability_ari_min": 0.93,
+    "pca_explained_variance_first4": [
+      0.486,
+      0.243,
+      0.141,
+      0.074
+    ]
+  },
+  "xgb": {
+    "train_in_sample": {
+      "R2": 0.994,
+      "MAE": 0.225
+    },
+    "known": {
+      "R2": 0.865,
+      "MAE": 0.918
+    },
+    "unseen": {
+      "R2": 0.537,
+      "MAE": 1.81
+    },
+    "earthquake": {
+      "R2": 0.206,
+      "MAE": 2.211
+    },
+    "seed_spread_R2": {
+      "known series": 0.011,
+      "unseen series": 0.033
+    },
+    "shap_share": {
+      "design": 0.485,
+      "rocking demand": 0.349,
+      "soil": 0.155,
+      "test type": 0.011
+    },
+    "worst_campaign_unseen": "P2011SQF",
+    "worst_campaign_MAE": 2.82,
+    "earthquake_by_overlap": {
+      "series also in FoRCy": {
+        "R2": 0.119,
+        "MAE": 1.143,
+        "n": 26.0
+      },
+      "other series": {
+        "R2": 0.174,
+        "MAE": 2.474,
+        "n": 106.0
+      }
+    }
+  },
+  "bayes": {
+    "tau": 1.11,
+    "typical_lab_factor": 3.0,
+    "extreme_lab_ratio": 13.0,
+    "tau_with_soil": 1.09,
+    "soil_share_of_lab_variance": 0.046,
+    "density_coefficient": -0.49,
+    "density_coefficient_sd": 0.07,
+    "P_denser_settles_less": 1.0,
+    "rhat_tau": {
+      "without_soil": 1.036,
+      "with_soil": 1.017
+    },
+    "coverage90_known": 84.3,
+    "coverage90_new": 85.6,
+    "coverage50_new": 23.6,
+    "coverage90_earthquake": 79.5,
+    "R2_median_new": 0.39,
+    "MAE_median_new": 2.11,
+    "band_width_known": 1.1,
+    "band_width_new": 4.04,
+    "band_widening_factor": 3.7,
+    "worst_covered_campaigns": {
+      "LJD01": 69.0,
+      "P2011SQF": 77.0,
+      "SSG_03": 80.0
+    },
+    "factor_range_within_UC_Davis": 8.2,
+    "UC_Davis_campaigns": 6,
+    "xgb_bias_sign_matches_campaign_factor": "9 of 10",
+    "coverage90_earthquake_by_overlap": {
+      "series also in FoRCy": 92.3,
+      "other series": 76.4
+    }
+  },
+  "cann": {
+    "records": 281,
+    "cycles": 765,
+    "valid_cycles": 680,
+    "rejected": {
+      "G3: Aw < 0 (energy created)": 16,
+      "G4: beta > 2/pi": 0,
+      "G4: Aw > Ap (beyond rigid-plastic)": 2,
+      "noise: theta_a < 0.5 mrad": 30,
+      "G1: A/Ac < 1": 43
+    },
+    "desilva_K_within2_range": [
+      73.0,
+      100.0
+    ],
+    "desilva_beta_within2_range": [
+      32.0,
+      78.0
+    ],
+    "tests": 248,
+    "branches": 1706,
+    "campaigns": 9,
+    "largest_campaign_tests": 159,
+    "spearman_eta_AAc": -0.6,
+    "spearman_eta_Dr": -0.08,
+    "eta_TRISEE": {
+      "TRISEE_HD": 0.53,
+      "TRISEE_LD": 0.89
+    },
+    "nrmse_cann": 0.51,
+    "nrmse_fixed": 0.49,
+    "K_within2": {
+      "cann": 93.0,
+      "fixed": 96.0,
+      "desilva": 76.0
+    },
+    "beta_within2": {
+      "cann": 57.0,
+      "fixed": 62.0,
+      "desilva": 36.0
+    },
+    "campaigns_where_cann_beats_fixed": 5
+  },
+  "budget": {
+    "K_repeatability_ln": 0.026,
+    "beta_repeatability_ln": 0.047,
+    "Dr_back_calculated_sd_pp": 9.6,
+    "Dr_sd_reported_pp": 5.0,
+    "K_law_ln": 0.405,
+    "beta_law_ln": 0.958,
+    "AAc_chain_ln": 0.594,
+    "lab_tau_ln": 1.113,
+    "AAc_chain_median_ratio": 0.8,
+    "AAc_chain_within2": 84.0,
+    "AAc_chain_per_series": {
+      "Cyclic loading experiment": 0.68,
+      "LJD01": 0.78,
+      "MAH03": 1.46,
+      "MAHS-1": 1.41,
+      "P2011SQF": 0.46,
+      "SSG_02": 0.69,
+      "SSG_03": 1.26,
+      "SSG_04": 0.77,
+      "TRISEE_HD": 3.28,
+      "TRISEE_LD": 3.47
+    }
+  },
+  "sensitivity": {
+    "noP2011_R2_known": 0.49,
+    "noP2011_R2_unseen": 0.27,
+    "noP2011_tau": 0.99,
+    "noP2011_P_denser": 0.87,
+    "noP2011_rhat": 1.31,
+    "noP2011_coverage90_new": 92.0,
+    "noforce_R2_unseen": 0.54,
+    "noforce_tau": 1.11,
+    "balanced_R2_known": 0.72,
+    "balanced_R2_unseen": 0.46
+  },
+  "curve": {
+    "XGBoost": {
+      "3": {
+        "MAE": 1.39,
+        "MAE_relative_to_9": 1.1
+      },
+      "5": {
+        "MAE": 1.19,
+        "MAE_relative_to_9": 1.06
+      },
+      "7": {
+        "MAE": 1.19,
+        "MAE_relative_to_9": 1.02
+      },
+      "9": {
+        "MAE": 1.2,
+        "MAE_relative_to_9": 1.0
+      }
+    },
+    "Bayesian": {
+      "3": {
+        "MAE": 1.04,
+        "MAE_relative_to_9": 1.0,
+        "coverage90": 91.56,
+        "width90": 7.74
+      },
+      "5": {
+        "MAE": 0.92,
+        "MAE_relative_to_9": 0.92,
+        "coverage90": 97.32,
+        "width90": 7.89
+      },
+      "7": {
+        "MAE": 1.12,
+        "MAE_relative_to_9": 0.95,
+        "coverage90": 84.94,
+        "width90": 6.4
+      },
+      "9": {
+        "MAE": 0.98,
+        "MAE_relative_to_9": 1.0,
+        "coverage90": 98.21,
+        "width90": 4.37
+      }
+    },
+    "fits": {
+      "XGBoost": 310,
+      "Bayesian": 70,
+      "bayes_fits_rhat_above_1.05": 23,
+      "bayes_rhat_above_1.05_by_n": {
+        "3": 11,
+        "5": 10,
+        "7": 2,
+        "9": 0
+      }
+    }
+  },
+  "leakage": {
+    "new-campaign folds: no campaign in both train and test": true,
+    "known-campaign folds: no footing test (event) in both train and test": true,
+    "new-campaign folds: identical input rows shared between train and test": 0,
+    "inputs exclude the target and outcome-derived columns (s/L, m_max, peak tilt)": true,
+    "FoRDy (earthquake tests) never used for training or tuning": true,
+    "hyperparameters fixed in advance (no search on held-out data)": true,
+    "Bayesian library standardised with training rows only (inside each fit)": true,
+    "campaign names shared by FoRCy and FoRDy": [
+      "LJD01"
+    ]
+  },
+  "checks": {
+    "every modelled footing has A/Ac ≥ 1 (G1)": true,
+    "no footing on clay is modelled": true,
+    "every modelled packet has a rotation and a settlement": true,
+    "Bayesian chains agree (r̂ of τ < 1.05)": true,
+    "CANN parameters inside their admissible ranges": true,
+    "valid loops dissipate energy (G3) and β ≤ 2/π (G4)": true,
+    "SHAP values add up to the XGBoost prediction": true,
+    "leakage: folds disjoint and no shared rows": true
+  },
+  "environment": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.2.0",
+    "torch": "2.5.1",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.9",
+    "seed": 42
+  }
+}
