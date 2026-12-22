@@ -1,0 +1,19 @@
+Copyright (c) 2026 Jimena Campos. All rights reserved.
+
+This repository is published for viewing as a portfolio sample. It is not released under an
+open-source licence. No permission is granted to use, copy, modify, merge, publish, distribute,
+sublicense or sell the code or the text, in whole or in part, without the prior written
+permission of the author.
+
+Origin. This project started as an individual micro-project in a graduate course at ETH Zurich
+(autumn 2026) and has since been developed further by the author. It is not affiliated with,
+or endorsed by, ETH Zurich.
+
+Third-party data. The FoRCy and FoRDy databases are not included in this repository. They belong
+to their authors and are distributed by DataCenterHub under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0):
+  FoRCy  doi:10.13019/t0cq-qf64
+  FoRDy  doi:10.13019/3rqyd929
+The figures and derived results in reports/ are adaptations of these databases. They credit the
+database authors and are shared under CC BY-NC-SA 4.0, as that licence requires; the notice above
+applies to the code and the text.
